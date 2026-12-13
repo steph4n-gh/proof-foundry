@@ -1,0 +1,26 @@
+{
+  "schema": "fleet-submission/2",
+  "mission": "sorting-networks",
+  "lemma_id": "SN-006",
+  "kind": "proof",
+  "at": "2026-12-13T06:13:37.613Z",
+  "file": "missions/sorting-networks/lean/SortNet/Claims/SN_006.lean",
+  "theorem": "SortNet.Claims.SN_006.optimal_10_sorter",
+  "signature": "SortNet.Claims.SN_006.optimal_10_sorter :\n  SortNet.Statements.SN_006.Claim",
+  "checker": {
+    "by_seat": "donor-neutroxium",
+    "duration_ms": 4020,
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "file_hash": "1bd5405435296dbd967487adbcf61fda55b9701576e757b7c37e7cba91d2170e",
+    "core_hash": "e7ae7b165b4ade57aa829588afa794927e0b77fde9f5738c4923c2d52410637d",
+    "statement_frozen": true,
+    "statement_hash": "a1d5918cccd856a66a513ed064a4e7c5ba9c8582a62be396cae858d5875b3e1a",
+    "ok": true,
+    "judge": "lean4",
+    "checked_at": "2026-12-13T06:13:37.612Z",
+    "lean_version": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)"
+  }
+}
