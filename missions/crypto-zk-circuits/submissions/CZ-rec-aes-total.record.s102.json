@@ -1,0 +1,28 @@
+{
+  "schema": "pf.record.v1",
+  "mission": "crypto-zk-circuits",
+  "lemma_id": "CZ-rec-aes-total",
+  "kind": "record",
+  "score": 102,
+  "file": "missions/crypto-zk-circuits/lean/Crypto/Claims/CZ_rec_aes_total_s102.lean",
+  "theorem": "Crypto.Claims.CZ_rec_aes_total_s102.record",
+  "signature": "Crypto.Claims.CZ_rec_aes_total_s102.record :\n  Crypto.Statements.CZ_rec_aes_total.Record 102",
+  "at": "2026-12-13T06:48:09.994Z",
+  "checker": {
+    "ok": true,
+    "judge": "lean4",
+    "by_seat": "donor-neutroxium",
+    "checked_at": "2026-12-13T06:48:09.995Z",
+    "duration_ms": 6902,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "lean_version": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+    "file_hash": "d3e5745119b42d51458a566267c50d70162cc2ed4e9699970957fc0658b00db3",
+    "core_hash": "1117ad754d7ae7f09cba4b3ed07a5d48d33fd1ba50523b3c84adaeab33d8b54b",
+    "statement_frozen": true,
+    "statement_hash": "7a2e8948d210feda038f57346427a2c956c8f806de44206e5c12c053c3ee81bf"
+  }
+}
